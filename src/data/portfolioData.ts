@@ -72,8 +72,7 @@ export interface WritingLink {
   url: string;
 }
 
-export const RESUME_PDF_PATH =
-  '/assets/aistudio/Elvis_Otwoma___Senior_Data_Analyst_Resume_b323bbdf.pdf';
+export const RESUME_PDF_PATH = `${import.meta.env.BASE_URL}assets/aistudio/Elvis_Otwoma___Senior_Data_Analyst_Resume_b323bbdf.pdf`;
 
 export const PROFILE = {
   name: 'Elvis Otwoma',
